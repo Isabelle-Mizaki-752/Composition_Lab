@@ -1,0 +1,13 @@
+"C:\Program Files\JetBrains\CLion 2025.3.1.1\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug -G "MinGW Makefiles" -S C:\Users\fukud\Downloads\MultiFile-Refactoring-IDE-main\MultiFile-Refactoring-IDE-main -B C:\Users\fukud\Downloads\MultiFile-Refactoring-IDE-main\MultiFile-Refactoring-IDE-main\cmake-build-debug
+-- Configuring done (0.1s)
+CMake Error at CMakeLists.txt:6 (add_executable):
+  Cannot find source file:
+
+    main.cpp,
+
+
+CMake Error at CMakeLists.txt:6 (add_executable):
+  No SOURCES given to target: MultiFileIDE
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
